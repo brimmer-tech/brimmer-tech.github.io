@@ -133,7 +133,7 @@
   h2.section { margin: 0 0 0.35rem; font-family: "Lilita One", "Arial Black", "Helvetica Neue", Impact, sans-serif; font-weight: 400; font-size: clamp(2.1rem, 4.2vw, 3rem); line-height: 1.05; letter-spacing: 0.01em; }
   .section-note { margin: 0 0 1.75rem; color: var(--ink-soft); max-width: 55ch; }
 
-  .courses { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1.75rem; }
+  .courses { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.75rem; }
   .course {
     display: grid;
     grid-template-columns: 1fr auto;
@@ -146,6 +146,7 @@
   .course.csa { --c: var(--blue); transform: rotate(-0.7deg); }
   .course.csp { --c: var(--green); transform: rotate(0.7deg); }
   .course.tech9 { --c: var(--purple); transform: rotate(-0.4deg); }
+  .course.cyber { --c: var(--orange); transform: rotate(0.5deg); }
   .course:hover, .course:focus-visible { transform: rotate(0deg) translateY(-3px); }
   .course h3 { margin: 0; font-size: 1.85rem; line-height: 1.1; grid-column: 1; }
   .course .lang { grid-column: 1; margin: 0; font-weight: 700; color: var(--c); }
@@ -274,7 +275,7 @@
         </video>
       </div>
       <div class="video-text">
-        <h2 id="vibe">BUILD A CUSTOM APP!</h2>
+        <h2 id="vibe">What is vibe coding?</h2>
         <p>You describe the app you want, an AI writes the code, and then you run it, test it, and keep refining until it works. Watch how the aquarium project came together.</p>
         <ol class="steps" aria-label="The four steps of vibe coding">
           <li class="sketch">Describe</li>
@@ -328,11 +329,23 @@
             <p class="desc">Hands-on projects in robotics, coding, and how AI works.</p>
             <span class="go">Open the Tech 9 site</span>
           </a>
+          <a class="course cyber sketch" href="https://brimmer-tech.github.io/ap-cybersecurity/">
+            <p class="lang">Security</p>
+            <h3>AP Cybersecurity</h3>
+            <svg class="icon doodle" viewBox="0 0 80 80" aria-hidden="true">
+              <path d="M26 36 v-9 a14 14 0 0 1 28 0 v9" fill="none" stroke="var(--orange)" stroke-width="5"/>
+              <rect x="16" y="36" width="48" height="34" rx="9" fill="none" stroke="var(--orange)" stroke-width="5"/>
+              <circle cx="40" cy="50" r="4.5" fill="var(--purple)"/>
+              <path d="M40 54 v7" stroke="var(--purple)" stroke-width="4"/>
+            </svg>
+            <p class="desc">Hands-on labs: try an attack or a defense, see what happens, then fix it.</p>
+            <span class="go">Open the Cybersecurity site</span>
+          </a>
         </div>
       </section>
 
       <section aria-labelledby="showcase">
-        <h2 class="section" id="showcase">A Few Sample Custom Apps</h2>
+        <h2 class="section" id="showcase">Made with vibe coding</h2>
         <p class="section-note">A few of the apps built for classes across the school, from biology to music. Pick one and try it out.</p>
         <ul class="showcase">
           <li class="tile sketch">
@@ -395,7 +408,7 @@
             <h2 id="teachers">Teachers</h2>
             <p>Try all 20 classroom apps, borrow what’s useful for your subject, and share feedback.</p>
           </div>
-          <a class="button" href="https://brimmer-tech.github.io/artifacts/">Checkout More Apps!</a>
+          <a class="button" href="https://brimmer-tech.github.io/artifacts/">Review the apps</a>
         </div>
       </section>
     </main>
